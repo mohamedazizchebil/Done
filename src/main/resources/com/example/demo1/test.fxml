@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="557.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.ManagerHomeController">
+    <children>
+        <AnchorPane fx:id="main_form" prefHeight="200.0" prefWidth="200.0">
+            <children>
+                <BorderPane layoutX="79.0" layoutY="100.0" prefHeight="600.0" prefWidth="1100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <left>
+                        <AnchorPane prefHeight="555.0" prefWidth="211.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane prefHeight="555.0" prefWidth="214.0" style="-fx-background-color: #3FA2F6;" styleClass="nav-form" stylesheets="@style.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <Button fx:id="Profile" layoutX="16.0" layoutY="313.0" mnemonicParsing="false" onAction="#editProfile" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Profil">
+                                            <graphic>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="USER" size="1.5em" />
+                                            </graphic></Button>
+                                        <Button fx:id="projects" layoutX="16.0" layoutY="243.0" mnemonicParsing="false" onAction="#projects" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Projects">
+                                            <graphic>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="FOLDER" size="1.5em" />
+                                            </graphic>
+                                        </Button>
+                                        <Button fx:id="employee_btn" layoutX="16.0" layoutY="278.0" mnemonicParsing="false" onAction="#Employees" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Employees">
+                                            <graphic>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="USERS" size="1.5em" />
+                                            </graphic></Button>
+                              <ImageView fitHeight="125.0" fitWidth="184.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@Images/Done.png" />
+                                 </image>
+                              </ImageView>
+                                        <Label layoutX="40.0" layoutY="141.0" prefHeight="70.0" prefWidth="154.0" text="Done" textFill="WHITE">
+                                            <font>
+                                                <Font name="Bauhaus 93" size="48.0" />
+                                            </font>
+                                        </Label>
+                              <Button fx:id="homeBtn" layoutX="16.0" layoutY="207.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Home">
+                                 <graphic>
+                                    <FontAwesomeIcon fill="WHITE" glyphName="HOME" size="1.5em" />
+                                 </graphic>
+                              </Button>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </left>
+                    <center>
+                        <AnchorPane prefHeight="531.0" prefWidth="889.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane fx:id="home_form" layoutX="63.0" layoutY="87.0" prefHeight="555.0" prefWidth="889.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane layoutX="13.0" layoutY="17.0" prefHeight="521.0" prefWidth="863.0">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <AnchorPane layoutY="87.0" prefHeight="155.0" prefWidth="863.0" style="-fx-background-color: #3FA2F6;">
+                                                    <styleClass>
+                                                        <String fx:value="white-bg" />
+                                                        <String fx:value="shadow" />
+                                                    </styleClass>
+                                                    <children>
+                                                        <AnchorPane layoutX="71.0" layoutY="10.0" prefHeight="136.0" prefWidth="254.0" style="-fx-background-color: #006BFF;" styleClass="card">
+                                                            <children>
+                                                                <FontAwesomeIcon fill="WHITE" glyphName="USERS" layoutX="14.0" layoutY="85.0" size="4em" />
+                                                                <Label layoutX="77.0" layoutY="92.0" text="Total Employees" textFill="WHITE">
+                                                                    <font>
+                                                                        <Font name="Tahoma" size="17.0" />
+                                                                    </font>
+                                                                </Label>
+                                                                <Label fx:id="home_totalEmployees" alignment="CENTER_RIGHT" layoutX="87.0" layoutY="14.0" prefHeight="21.0" prefWidth="148.0" text="0" textFill="WHITE">
+                                                                    <font>
+                                                                        <Font name="Arial" size="25.0" />
+                                                                    </font>
+                                                                </Label>
+                                                            </children>
+                                                        </AnchorPane>
+                                                        <AnchorPane layoutX="519.0" layoutY="10.0" prefHeight="136.0" prefWidth="254.0" style="-fx-background-color: #006BFF;" styleClass="card">
+                                                            <children>
+                                                                <FontAwesomeIcon fill="WHITE" glyphName="CHECK" layoutX="14.0" layoutY="90.0" size="4em" />
+                                                                <Label layoutX="77.0" layoutY="97.0" text="Total Projects" textFill="WHITE">
+                                                                    <font>
+                                                                        <Font name="Tahoma" size="17.0" />
+                                                                    </font>
+                                                                </Label>
+                                                                <Label fx:id="home_totalProjects" alignment="CENTER_RIGHT" layoutX="87.0" layoutY="19.0" prefHeight="21.0" prefWidth="148.0" text="0" textFill="WHITE">
+                                                                    <font>
+                                                                        <Font name="Arial" size="25.0" />
+                                                                    </font>
+                                                                </Label>
+                                                            </children>
+                                                        </AnchorPane>
+                                                    </children>
+                                                </AnchorPane>
+                                    <Label fx:id="username" alignment="CENTER" layoutX="21.0" layoutY="14.0" prefHeight="36.0" prefWidth="274.0" text="Welcome Admin">
+                                       <font>
+                                          <Font name="Arial Bold" size="30.0" />
+                                       </font>
+                                    </Label>
+                                    <Button fx:id="logout" layoutX="728.0" layoutY="10.0" mnemonicParsing="false" onAction="#logoutBtnAction" style="-fx-background-color: #87A2FF;">
+                                       <styleClass>
+                                          <String fx:value="logout" />
+                                          <String fx:value="shadow" />
+                                       </styleClass>
+                                       <graphic>
+                                          <FontAwesomeIcon fill="WHITE" glyphName="SIGN_OUT" size="2em" />
+                                       </graphic>
+                                    </Button>
+                                    <Text layoutX="775.0" layoutY="31.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Logout">
+                                       <font>
+                                          <Font name="Berlin Sans FB" size="18.0" />
+                                       </font>
+                                    </Text>
+                                            </children>
+                                        </AnchorPane>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </center>
+                </BorderPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

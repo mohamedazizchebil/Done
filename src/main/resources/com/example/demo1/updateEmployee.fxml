@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="594.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.UpdateEmployeeController">
+    <children>
+        <AnchorPane fx:id="main_form" prefHeight="400.0" prefWidth="590.0">
+            <children>
+                <AnchorPane layoutX="7.0" layoutY="8.0" prefHeight="384.0" prefWidth="579.0" stylesheets="@style.css" AnchorPane.bottomAnchor="8.0">
+                    <children>
+                        <Label layoutX="33.0" layoutY="130.0" text="First Name:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_firstName" layoutX="115.0" layoutY="127.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <Label layoutX="34.0" layoutY="168.0" text="Last Name:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_lastName" layoutX="115.0" layoutY="165.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <Label layoutX="61.0" layoutY="209.0" text="Status:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <ComboBox fx:id="update_employee_position" layoutX="115.0" layoutY="203.0" prefHeight="25.0" prefWidth="160.0" promptText="Choose" styleClass="textfield" />
+                        <Label layoutX="43.0" layoutY="281.0" text="Phone #:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_phoneNum" layoutX="113.0" layoutY="277.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <Label layoutX="325.0" layoutY="210.0" text="Email:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_email" layoutX="375.0" layoutY="206.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <Button fx:id="employee_save_update_Btn" layoutX="193.0" layoutY="322.0" mnemonicParsing="false" onAction="#saveUpdate" prefHeight="41.0" prefWidth="85.0" style="-fx-background-color: #006BFF;" styleClass="delete-btn" text="Save" />
+                        <Button fx:id="employee_cancelBtn" layoutX="310.0" layoutY="322.0" mnemonicParsing="false" onAction="#cancel" prefHeight="41.0" prefWidth="85.0" style="-fx-background-color: #006BFF;" styleClass="update-btn" text="Cancel" />
+                        <Label layoutX="301.0" layoutY="281.0" text="Password:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_password" layoutX="374.0" layoutY="277.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <Label layoutX="28.0" layoutY="36.0" styleClass="header-1" text="Employee's Information">
+                            <font>
+                                <Font name="Tahoma" size="23.0" />
+                            </font>
+                        </Label>
+                        <Button fx:id="employee_importBtn" layoutX="382.0" layoutY="127.0" mnemonicParsing="false" onAction="#employeeInsertImage" prefHeight="25.0" prefWidth="112.0" styleClass="btn-1" text="Import" />
+                        <Label layoutX="58.0" layoutY="246.0" text="Gender:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <ComboBox fx:id="update_employee_gender" layoutX="115.0" layoutY="242.0" prefHeight="25.0" prefWidth="160.0" promptText="Choose" styleClass="textfield" />
+                        <Label layoutX="324.0" layoutY="169.0" text="Salary:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_salary" layoutX="376.0" layoutY="165.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <Label layoutX="302.0" layoutY="246.0" text="Usename:">
+                            <font>
+                                <Font name="Tahoma" size="14.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="update_employee_username" layoutX="375.0" layoutY="243.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                        <AnchorPane layoutX="382.0" layoutY="6.0" prefHeight="121.0" prefWidth="112.0" stylesheets="@style.css">
+                            <styleClass>
+                                <String fx:value="white-bg" />
+                                <String fx:value="shadow" />
+                            </styleClass>
+                            <children>
+                                <ImageView fx:id="update_employee_imageView" fitHeight="121.0" fitWidth="112.0" pickOnBounds="true" preserveRatio="true" />
+                            </children>
+                        </AnchorPane>
+                  <TextField fx:id="update_employee_id" layoutX="113.0" layoutY="85.0" prefHeight="25.0" prefWidth="160.0" styleClass="textfield" />
+                    </children>
+                    <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="shadow" />
+                    </styleClass>
+                </AnchorPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

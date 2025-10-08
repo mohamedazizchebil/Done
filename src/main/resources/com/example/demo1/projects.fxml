@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="592.0" prefWidth="1163.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.ProjectController">
+   <children>
+      <AnchorPane layoutX="243.0" layoutY="30.0" prefHeight="453.0" prefWidth="581.0">
+         <styleClass>
+            <String fx:value="white-bg" />
+            <String fx:value="shadow" />
+         </styleClass>
+      </AnchorPane>
+      <StackPane layoutX="10.0" layoutY="10.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="557.0" prefWidth="1100.0">
+         <children>
+            <AnchorPane fx:id="main_form" prefHeight="200.0" prefWidth="200.0">
+               <children>
+                  <BorderPane layoutX="79.0" layoutY="100.0" prefHeight="600.0" prefWidth="1100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                     <left>
+                        <AnchorPane prefHeight="555.0" prefWidth="211.0" BorderPane.alignment="CENTER">
+                           <children>
+                              <AnchorPane layoutX="-9.6" layoutY="-9.6" prefHeight="592.0" prefWidth="221.0" style="-fx-background-color: #3FA2F6;" styleClass="nav-form" stylesheets="@style.css" AnchorPane.bottomAnchor="-25.0" AnchorPane.leftAnchor="-10.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="-10.0">
+                                 <children>
+                                    <Button fx:id="HomeBtn" layoutX="16.0" layoutY="207.0" mnemonicParsing="false" onAction="#ReturnHome" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Home">
+                                       <graphic>
+                                          <FontAwesomeIcon fill="WHITE" glyphName="HOME" size="1.5em" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="ProfileBtn" layoutX="16.0" layoutY="318.0" mnemonicParsing="false" onAction="#Profile" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Profil">
+                                       <graphic>
+                                          <FontAwesomeIcon fill="WHITE" glyphName="USER" size="1.5em" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="projectsBtn" layoutX="15.0" layoutY="245.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Projects">
+                                       <graphic>
+                                          <FontAwesomeIcon fill="WHITE" glyphName="FOLDER" size="1.5em" />
+                                       </graphic>
+                                    </Button>
+                                    <Button fx:id="EmployeesBtn" layoutX="14.0" layoutY="282.0" mnemonicParsing="false" onAction="#Employees" prefHeight="35.0" prefWidth="180.0" styleClass="nav-btn" text="Employees">
+                                       <graphic>
+                                          <FontAwesomeIcon fill="WHITE" glyphName="USERS" size="1.5em" />
+                                       </graphic>
+                                    </Button>
+                                    <Label layoutX="41.0" layoutY="136.0" prefHeight="70.0" prefWidth="154.0" text="Done" textFill="WHITE">
+                                       <font>
+                                          <Font name="Bauhaus 93" size="48.0" />
+                                       </font>
+                                    </Label>
+                                    <ImageView fitHeight="125.0" fitWidth="184.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@Images/Done.png" />
+                                       </image>
+                                    </ImageView>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </left>
+                     <center>
+                        <AnchorPane prefHeight="531.0" prefWidth="889.0" BorderPane.alignment="CENTER">
+                           <children>
+                              <AnchorPane fx:id="addEmployee_form" layoutX="-8.0" layoutY="8.0" prefHeight="555.0" prefWidth="889.0" styleClass="circle-button" stylesheets="@style.css" AnchorPane.bottomAnchor="-5.0" AnchorPane.leftAnchor="-5.0" AnchorPane.rightAnchor="5.0" AnchorPane.topAnchor="5.0">
+                                 <children>
+                                    <AnchorPane layoutX="15.0" layoutY="14.0" prefHeight="528.0" prefWidth="859.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="5.0">
+                                       <children>
+                                          <AnchorPane layoutX="26.0" prefHeight="453.0" prefWidth="581.0" AnchorPane.bottomAnchor="5.0" AnchorPane.leftAnchor="5.0" AnchorPane.topAnchor="5.0">
+                                             <children>
+                                                <TableView fx:id="projectTable" layoutX="10.0" layoutY="62.0" onMouseClicked="#selectedProject" prefHeight="439.0" prefWidth="561.0" stylesheets="@style.css" AnchorPane.leftAnchor="8.0" AnchorPane.rightAnchor="12.0" AnchorPane.topAnchor="62.0">
+                                                   <columns>
+                                                      <TableColumn fx:id="projectId" prefWidth="37.0" text="ID" />
+                                                      <TableColumn fx:id="projectName" prefWidth="119.2000846862793" text="Project Name" />
+                                                      <TableColumn fx:id="projectStartDate" minWidth="1.5999832153320312" prefWidth="107.19993591308594" text="StartDate" />
+                                                      <TableColumn fx:id="projectEndDate" prefWidth="141.60003662109375" text="EndDate" />
+                                                      <TableColumn fx:id="projectOwner" minWidth="0.0" prefWidth="155.19992065429688" text="ProjectOwner" />
+                                                   </columns>
+                                                </TableView>
+                                                <TextField fx:id="ProjectSearchField" layoutX="14.0" layoutY="14.0" onAction="#searchProject" prefHeight="30.0" prefWidth="277.0" promptText="Seach" styleClass="search" stylesheets="@style.css" AnchorPane.leftAnchor="15.0" />
+                                                <FontAwesomeIcon glyphName="SEARCH" layoutX="264.0" layoutY="35.0" size="1.5em" />
+                                                <Button fx:id="addBtn" layoutX="482.0" layoutY="17.0" mnemonicParsing="false" onAction="#add" prefHeight="41.0" prefWidth="85.0" style="-fx-background-color: #006BFF;" styleClass="add-btn" stylesheets="@style.css" />
+                                                <FontAwesomeIcon fill="WHITE" glyphName="PLUS" layoutX="517.0" layoutY="48.0" size="2em" />
+                                             </children>
+                                             <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </AnchorPane>
+                                          <AnchorPane layoutX="601.0" layoutY="5.0" prefHeight="532.0" prefWidth="274.0" stylesheets="@style.css" AnchorPane.bottomAnchor="4.599999999999909" AnchorPane.rightAnchor="-7.399999999999977" AnchorPane.topAnchor="5.0">
+                                             <children>
+                                                <VBox layoutX="17.0" layoutY="174.0" spacing="10.0">
+                                                   <children>
+                                                      <Label text="ID:">
+                                                         <font>
+                                                            <Font name="Tahoma" size="14.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <Label text="ProjectName:">
+                                                         <font>
+                                                            <Font name="Tahoma" size="14.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <Label lineSpacing="10.0" text="StartDate:">
+                                                         <font>
+                                                            <Font name="Tahoma" size="14.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <Label lineSpacing="10.0" text="EndDate:">
+                                                         <font>
+                                                            <Font name="Tahoma" size="14.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <Label layoutX="10.0" layoutY="96.0" lineSpacing="10.0" text="ProjectOwner:">
+                                                         <font>
+                                                            <Font name="Tahoma" size="14.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </VBox>
+                                                <Button fx:id="deleteBtn" layoutX="37.0" layoutY="403.0" mnemonicParsing="false" onAction="#deleteProject" prefHeight="41.0" prefWidth="85.0" style="-fx-background-color: #006BFF;" styleClass="delete-btn">
+                                                   <graphic>
+                                                      <FontAwesomeIcon fill="WHITE" glyphName="TRASH" size="1.5em" />
+                                                   </graphic>
+                                                </Button>
+                                                <Button fx:id="updateBtn" layoutX="164.0" layoutY="403.0" mnemonicParsing="false" onAction="#updateproject" prefHeight="41.0" prefWidth="85.0" style="-fx-background-color: #006BFF;" styleClass="update-btn">
+                                                   <graphic>
+                                                      <FontAwesomeIcon fill="WHITE" glyphName="EDIT" size="1.5em" />
+                                                   </graphic>
+                                                </Button>
+                                                <VBox layoutX="126.0" layoutY="174.0" prefHeight="125.0" prefWidth="24.0" spacing="11.0">
+                                                   <children>
+                                                      <Label fx:id="projectIdField" prefHeight="18.0" prefWidth="50.0" text="----" />
+                                                   </children>
+                                                </VBox>
+                                                <Label fx:id="projectNameField" layoutX="119.0" layoutY="204.0" text="------------------------" />
+                                                <Label fx:id="projectOwnerField" layoutX="124.0" layoutY="291.0" text="----------------------" />
+                                                <Label fx:id="projectStartDateField" layoutX="110.0" layoutY="234.0" text="-------------------------" />
+                                                <Label fx:id="projectEndDateField" layoutX="103.0" layoutY="261.0" text="---------------------------" />
+                                                <Button fx:id="TasksBtn" layoutX="98.0" layoutY="470.0" mnemonicParsing="false" onAction="#Tasks" prefHeight="41.0" prefWidth="85.0" style="-fx-background-color: #006BFF;" styleClass="delete-btn">
+                                                   <graphic>
+                                                      <FontAwesomeIcon fill="WHITE" glyphName="TASKS" size="1.5em" />
+                                                   </graphic>
+                                                </Button>
+                                             </children>
+                                             <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </AnchorPane>
+                                       </children>
+                                    </AnchorPane>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </center>
+                  </BorderPane>
+               </children>
+            </AnchorPane>
+         </children>
+      </StackPane>
+   </children>
+</AnchorPane>
